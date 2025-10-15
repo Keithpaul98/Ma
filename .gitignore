@@ -1,0 +1,17 @@
+# Helper files
+create_placeholder_images.html
+
+# Documentation (optional - you can remove these lines if you want to include them)
+IMAGE_INSTRUCTIONS.md
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
